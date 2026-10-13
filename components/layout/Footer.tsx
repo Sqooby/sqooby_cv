@@ -1,10 +1,10 @@
 import { Github, Linkedin, Mail } from 'lucide-react'
 
 const links = [
-  { label: 'Projekty', href: '#projects' },
-  { label: 'O mnie', href: '#about' },
-  { label: 'Umiejętności', href: '#skills' },
-  { label: 'Kontakt', href: '#contact' },
+  { label: 'Projekty', href: '/#projects' },
+  { label: 'O mnie', href: '/#about' },
+  { label: 'Umiejętności', href: '/#skills' },
+  { label: 'Kontakt', href: '/#contact' },
 ]
 
 const socials = [

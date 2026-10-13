@@ -37,7 +37,7 @@ export default function Projects() {
                 tags={project.technologies.slice(0, 3)}
                 image={project.image}
                 palette={palettes[i % palettes.length]}
-                href={project.liveUrl ?? project.githubUrl ?? '#'}
+                href={`/projekty/${project.slug}`}
               />
             </TiltCard>
           ))}

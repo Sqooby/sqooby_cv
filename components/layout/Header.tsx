@@ -6,10 +6,10 @@ import { Pill } from '@/components/ds/Pill'
 import { Button } from '@/components/ds/Button'
 
 const navItems = [
-  { name: 'Projekty', href: '#projects' },
-  { name: 'O mnie', href: '#about' },
-  { name: 'Umiejętności', href: '#skills' },
-  { name: 'Doświadczenie', href: '#experience' },
+  { name: 'Projekty', href: '/#projects' },
+  { name: 'O mnie', href: '/#about' },
+  { name: 'Umiejętności', href: '/#skills' },
+  { name: 'Doświadczenie', href: '/#experience' },
 ]
 
 export default function Header() {
@@ -19,7 +19,7 @@ export default function Header() {
     <header className="fixed left-0 right-0 top-4 z-40 mx-4">
       <div className="mx-auto flex max-w-page items-center justify-between gap-4 rounded-full border-2 border-ink-900 bg-paper-000/80 py-2 pl-6 pr-2 shadow-sticker backdrop-blur-[14px]">
         <a
-          href="#top"
+          href="/#top"
           className="whitespace-nowrap font-display text-xl font-black text-ink-900 no-underline md:text-title-3"
           style={{ fontVariationSettings: '"wdth" 125', letterSpacing: '-0.02em' }}
         >
@@ -37,7 +37,7 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <Button
             size="sm"
-            href="#contact"
+            href="/#contact"
             icon={<ArrowRight size={14} strokeWidth={2} />}
             className="!shadow-sticker-sm active:!shadow-sticker-press"
           >
