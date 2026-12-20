@@ -54,7 +54,7 @@ export const projectsData: Project[] = [
   {
     id: '8',
     slug: 'wedding-pages',
-    title: 'Wedding Pages (Serca dwa)',
+    title: 'Serca dwa',
     description:
       'Platforma SaaS do tworzenia stron ślubnych. Pary młode budują własną stronę w wizualnym kreatorze, zbierają RSVP i zarządzają gośćmi, a każda para dostaje własną subdomenę.',
     image: '/images/projects/wedding-pages.jpg',
