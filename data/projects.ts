@@ -52,6 +52,82 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: '8',
+    slug: 'wedding-pages',
+    title: 'Wedding Pages',
+    description:
+      'Platforma SaaS do tworzenia stron ślubnych. Pary młode budują własną stronę w wizualnym kreatorze, zbierają RSVP i zarządzają gośćmi, a każda para dostaje własną subdomenę.',
+    image: '',
+    technologies: ['Next.js', 'TypeScript', 'Node.js', 'Prisma', 'PostgreSQL', 'Cloudflare'],
+    featured: true,
+    category: 'Aplikacja webowa · SaaS',
+    tagline:
+      'Multi-tenant SaaS: wizualny kreator stron ślubnych, system RSVP i zarządzanie gośćmi, z jedną subdomeną dla każdej pary.',
+    role: 'Full-stack Developer (cały projekt)',
+    client: 'Projekt własny',
+    period: '2026',
+    platform: 'Web',
+    overview: [
+      'Wedding Pages to platforma, na której pary młode budują własne strony ślubne w wizualnym kreatorze. Do tego dochodzi system RSVP i zarządzanie gośćmi. Każda para dostaje własną subdomenę.',
+      'Jedno wdrożenie obsługuje wszystkie strony. Wildcard DNS kieruje ruch spod każdej subdomeny do tej samej aplikacji, para jest rozpoznawana po nagłówku Host, a middleware Next.js robi rewrite na odpowiednią stronę. Treść strony serwuje publiczny endpoint snapshotu.',
+      'Projekt zbudowałem samodzielnie, od monorepo ze współdzielonymi typami, przez warstwowy backend i kreator, po infrastrukturę i wdrożenia na środowiska dev i produkcyjne.',
+    ],
+    features: [
+      {
+        title: 'Wizualny kreator stron',
+        description:
+          'Para składa własną stronę ślubną w edytorze, ze stanem kreatora w Zustand i gotowymi szablonami stron.',
+      },
+      {
+        title: 'RSVP i goście',
+        description:
+          'System potwierdzania obecności i zarządzanie listą gości, z formularzami opartymi o React Hook Form i Zod.',
+      },
+      {
+        title: 'Subdomena dla każdej pary',
+        description:
+          'Wildcard DNS, rozpoznawanie pary po nagłówku Host, rewrite w middleware Next.js i publiczny endpoint snapshotu strony.',
+      },
+      {
+        title: 'Branding i SEO',
+        description:
+          'Własny system brandingu (komponenty SVG, generowanie rastrów) oraz osobne OG i SEO dla każdej pary.',
+      },
+      {
+        title: 'E-maile transakcyjne',
+        description: 'Wiadomości transakcyjne wysyłane z backendu w odpowiedzi na akcje użytkowników.',
+      },
+      {
+        title: 'Bezpieczeństwo',
+        description:
+          'JWT (access i refresh), bcrypt, rate limiting, allowlista CORS, Helmet oraz walidacja Zod na każdej granicy.',
+      },
+    ],
+    stack: [
+      {
+        label: 'Frontend',
+        items: ['Next.js 16 (App Router)', 'React', 'TypeScript', 'Tailwind CSS', 'Zustand', 'React Hook Form', 'Zod'],
+      },
+      { label: 'Backend', items: ['Node.js', 'Express', 'TypeScript', 'Prisma ORM', 'PostgreSQL', 'Redis'] },
+      {
+        label: 'Architektura',
+        items: ['Monorepo (npm workspaces)', 'Współdzielone typy', 'routes → controllers → services', 'Centralna obsługa błędów'],
+      },
+      {
+        label: 'Infrastruktura',
+        items: ['Cloudflare Workers (OpenNext)', 'Cloudflare R2', 'Railway', 'GitHub Actions'],
+      },
+      { label: 'Bezpieczeństwo', items: ['JWT', 'bcrypt', 'Rate limiting', 'CORS', 'Helmet'] },
+    ],
+    gallery: [],
+    learnings: [
+      'Projektowanie multi-tenant SaaS, w którym jedno wdrożenie obsługuje wiele subdomen.',
+      'Architektura monorepo ze współdzielonymi typami i warstwowym backendem.',
+      'Wdrożenia na Cloudflare Workers z OpenNext oraz na Railway, z osobnymi środowiskami dev i produkcyjnym.',
+      'Walidacja Zod na każdej granicy systemu i uwierzytelnianie JWT.',
+    ],
+  },
+  {
     id: '0',
     slug: 'onkoradar',
     title: 'OnkoRadar',
