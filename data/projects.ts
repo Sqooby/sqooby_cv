@@ -54,17 +54,19 @@ export const projectsData: Project[] = [
   {
     id: '8',
     slug: 'wedding-pages',
-    title: 'Wedding Pages',
+    title: 'Wedding Pages (Serca dwa)',
     description:
       'Platforma SaaS do tworzenia stron ślubnych. Pary młode budują własną stronę w wizualnym kreatorze, zbierają RSVP i zarządzają gośćmi, a każda para dostaje własną subdomenę.',
-    image: '',
+    image: '/images/projects/wedding-pages.jpg',
     technologies: ['Next.js', 'TypeScript', 'Node.js', 'Prisma', 'PostgreSQL', 'Cloudflare'],
+    liveUrl: 'https://sercadwa.com',
+    liveLabel: 'sercadwa.com',
     featured: true,
     category: 'Aplikacja webowa · SaaS',
     tagline:
       'Multi-tenant SaaS: wizualny kreator stron ślubnych, system RSVP i zarządzanie gośćmi, z jedną subdomeną dla każdej pary.',
     role: 'Full-stack Developer (cały projekt)',
-    client: 'Projekt własny',
+    client: 'Serca dwa (projekt własny)',
     period: '2026',
     platform: 'Web',
     overview: [
@@ -119,7 +121,15 @@ export const projectsData: Project[] = [
       },
       { label: 'Bezpieczeństwo', items: ['JWT', 'bcrypt', 'Rate limiting', 'CORS', 'Helmet'] },
     ],
-    gallery: [],
+    gallery: [
+      { src: '/images/projects/wedding-pages.jpg', alt: 'Strona główna Serca dwa', caption: 'Strona główna Serca dwa', device: 'desktop' },
+      { src: '/images/projects/wedding-pages/wasza-chwila.jpg', alt: 'Sekcja Wasza chwila na stronie Serca dwa', caption: 'Wasza chwila: wszystko w jednym miejscu', device: 'desktop' },
+      { src: '/images/projects/wedding-pages/rsvp.jpg', alt: 'Sekcja RSVP i opinie par', caption: 'RSVP: lista gości uzupełnia się sama', device: 'desktop' },
+      { src: '/images/projects/wedding-pages/realizacje.jpg', alt: 'Przykładowe realizacje stron ślubnych', caption: 'Przykładowe realizacje: trzy szablony', device: 'desktop' },
+      { src: '/images/projects/wedding-pages/cennik.jpg', alt: 'Cennik: pakiety Gold i Platinium', caption: 'Cennik: dwa pakiety', device: 'desktop' },
+      { src: '/images/projects/wedding-pages/mobile-start.jpg', alt: 'Strona główna na telefonie', caption: 'Wersja mobilna', device: 'mobile' },
+      { src: '/images/projects/wedding-pages/mobile-cennik.jpg', alt: 'Cennik na telefonie', caption: 'Cennik na telefonie', device: 'mobile' },
+    ],
     learnings: [
       'Projektowanie multi-tenant SaaS, w którym jedno wdrożenie obsługuje wiele subdomen.',
       'Architektura monorepo ze współdzielonymi typami i warstwowym backendem.',
