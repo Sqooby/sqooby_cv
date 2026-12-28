@@ -138,6 +138,80 @@ export const projectsData: Project[] = [
     ],
   },
   {
+    id: '9',
+    slug: 'careermatch',
+    title: 'CareerMatch',
+    description:
+      'Usługa, która z CV kandydata robi krótką listę ofert pracy z linkami do oryginalnych ogłoszeń. Silnik zbiera oferty z portali i stron kariery firm, filtruje je pod profil i ocenia.',
+    image: '/images/projects/careermatch.jpg',
+    technologies: ['Node.js', '.NET 8', 'React', 'TypeScript', 'PostgreSQL', 'Railway'],
+    liveUrl: 'https://careermatch.pl',
+    liveLabel: 'careermatch.pl',
+    featured: true,
+    category: 'Aplikacja webowa · Rekrutacja',
+    tagline:
+      'Wgraj CV, a dostaniesz listę pasujących ofert z kilku portali i stron kariery firm, bez duplikatów i z ostrzeżeniami o podejrzanych ogłoszeniach.',
+    role: 'Full-stack Developer (cały projekt)',
+    client: 'CareerMatch (projekt własny)',
+    period: '2026',
+    platform: 'Web',
+    overview: [
+      'CareerMatch (repozytorium scan-offert) zaczęło się jako ręczny skan ofert dla znajomych, który zajmował około godziny na klienta. Dziś to usługa, w której kandydat wgrywa CV, poprawia proponowany profil i po około minucie dostaje krótką listę ofert z linkami do oryginalnych ogłoszeń. Aplikuje sam, usługa niczego nie wysyła za niego.',
+      'Sercem jest silnik w Node.js: pobiera oferty z portali (justjoin.it, nofluffjobs, praca.pl, aplikuj.pl, infopraca.pl, egospodarka) oraz ze stron kariery firm w dziesięciu systemach rekrutacyjnych, usuwa duplikaty, filtruje je regułami i ocenia najlepsze. Wokół niego działają API w ASP.NET Core z PostgreSQL, worker z kolejką zadań w bazie i panel klienta w React.',
+      'Projekt zbudowałem samodzielnie, od silnika i modelu danych, przez API, worker i panel, po trzy środowiska (dev, staging, produkcja) z automatycznym wdrażaniem.',
+    ],
+    features: [
+      {
+        title: 'Profil z CV',
+        description:
+          'PDF albo wklejony tekst jest czytany regułowo, bez usług AI, a użytkownik poprawia proponowane frazy, poziom, widełki, języki i wykluczenia.',
+      },
+      {
+        title: 'Wiele źródeł naraz',
+        description:
+          'Portale IT i ogólne oraz strony kariery firm (Traffit, Lever, Greenhouse, Ashby, Workable i inne), ze wspólnym formatem oferty i deduplikacją.',
+      },
+      {
+        title: 'Filtr i ranking',
+        description:
+          'Filtr wstępny po lokalizacji, trybie pracy, poziomie, widełkach i wykluczeniach, z podanym powodem odrzucenia oraz opcjonalna ocena 1–5 z uzasadnieniem.',
+      },
+      {
+        title: 'Czerwone flagi',
+        description:
+          'Wykrywanie ofert-pułapek, ukrytego pracodawcy, starych ogłoszeń i „zdalnej” pracy z biurem w opisie.',
+      },
+      {
+        title: 'Raporty',
+        description: 'Raport w Markdown i PDF oraz historia skanów, dzięki której klient widzi, które oferty są nowe.',
+      },
+      {
+        title: 'Konta i limity',
+        description:
+          'Logowanie, plan darmowy z limitem wyszukiwań, panel admina i bezpiecznik kosztów skanów.',
+      },
+    ],
+    stack: [
+      { label: 'Silnik i worker', items: ['Node.js 22 (ESM)', 'Kolejka zadań w PostgreSQL', 'Playwright (PDF)', 'node:test'] },
+      { label: 'API', items: ['ASP.NET Core (.NET 8)', 'EF Core', 'Npgsql / PostgreSQL', 'OpenAPI', 'Sentry', 'xUnit + Testcontainers'] },
+      { label: 'Frontend', items: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query'] },
+      { label: 'Infrastruktura', items: ['Railway', 'Cloudflare Pages', 'GitHub Actions', 'Trzy środowiska: dev / stage / prod'] },
+    ],
+    gallery: [
+      { src: '/images/projects/careermatch.jpg', alt: 'Strona główna CareerMatch', caption: 'Strona główna CareerMatch', device: 'desktop' },
+      { src: '/images/projects/careermatch/jak-to-dziala.jpg', alt: 'Sekcja Jak to działa', caption: 'Trzy kroki: CV, profil, szukanie', device: 'desktop' },
+      { src: '/images/projects/careermatch/wynik.jpg', alt: 'Przykładowy wynik z ostrzeżeniem o ukrytym pracodawcy', caption: 'Przykładowy wynik z ostrzeżeniem', device: 'desktop' },
+      { src: '/images/projects/careermatch/mobile-start.jpg', alt: 'Strona główna na telefonie', caption: 'Wersja mobilna', device: 'mobile' },
+      { src: '/images/projects/careermatch/mobile-wynik.jpg', alt: 'Przykładowy wynik na telefonie', caption: 'Wynik na telefonie', device: 'mobile' },
+    ],
+    learnings: [
+      'Budowanie usługi od ręcznego procesu do samoobsługowego produktu z kontami, limitami i panelem admina.',
+      'Integracja z wieloma niejednorodnymi źródłami danych i ich normalizacja do jednego formatu.',
+      'Projektowanie kolejki zadań w PostgreSQL oraz kontraktu API w OpenAPI.',
+      'Wdrożenia na trzy środowiska z bramkami CI i bezpiecznymi migracjami bazy.',
+    ],
+  },
+  {
     id: '0',
     slug: 'onkoradar',
     title: 'OnkoRadar',
